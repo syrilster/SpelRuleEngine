@@ -1,0 +1,10 @@
+audit:
+  publish:
+    enabled: true
+    rules:
+      - name: "Publish non-AU customer event to filtered Audit topic"
+        expression: "#entityType == 'Customer' && #id != null && #id.startsWith('WID')"
+        enabled: true
+      - name: "Publish non-AU CustomerRelationship event to filtered Audit topic"
+        expression: "#entityType == 'CustomerRelationship' && #id != null && #id.startsWith('WID')"
+        enabled: true
