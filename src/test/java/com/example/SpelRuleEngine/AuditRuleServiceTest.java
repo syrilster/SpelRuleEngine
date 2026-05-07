@@ -37,7 +37,7 @@ public class AuditRuleServiceTest {
     @Test
     void shouldRouteEntityCustomerToFilteredTopicWhenIdStartsWithWid() {
         AuditEvent auditEvent = AuditEvent.builder()
-                .auditId("WID" + UUID.randomUUID().toString())
+                .auditId("WID" + UUID.randomUUID())
                 .entityType("Customer")
                 .build();
 
@@ -49,7 +49,7 @@ public class AuditRuleServiceTest {
     @Test
     void shouldRouteEntityCustomerRelToFilteredTopicWhenIdStartsWithWid() {
         AuditEvent auditEvent = AuditEvent.builder()
-                .auditId("WID" + UUID.randomUUID().toString())
+                .auditId("WID" + UUID.randomUUID())
                 .entityType("CustomerRelationship")
                 .build();
 
